@@ -35,6 +35,10 @@ A clean and modern password generator built with React + Vite. It lets you creat
 
 This project is a simple but practical tool for generating strong passwords quickly and safely. It is ideal for learning React state management, clipboard handling, and building a neat frontend UI.
 
-## Demo
+## Live Demo
 
-You can open the app locally in your browser after running the development server.
+Open the deployed project here:
+
+https://manasraj333.github.io/Random-password-generator/
+
+You can also run the app locally in your browser after running the development server.
